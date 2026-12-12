@@ -105,7 +105,8 @@ sequenceDiagram
     A->>DB: ROLLBACK
     A-->>C: 402 Payment Required (PAYMENT_DECLINED)
   end
-  A->>DB: INSERT bookings & booking_items; UPDATE idempotency_keys
+  A->>DB: INSERT bookings and booking_items
+  A->>DB: UPDATE idempotency_keys
   A->>DB: COMMIT
   A-->>C: 201 Created (booking, idempotentReplay: false)
 ```
