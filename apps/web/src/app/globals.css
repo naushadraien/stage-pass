@@ -1,0 +1,24 @@
+@import 'tailwindcss';
+
+@layer base {
+  :root {
+    color-scheme: light;
+  }
+
+  body {
+    background-color: #faf8f5;
+    color: #141413;
+    font-feature-settings: 'cv02', 'cv03', 'cv04', 'cv11';
+  }
+}
+
+.paper-grid {
+  background-image: radial-gradient(rgba(20, 20, 19, 0.05) 1px, transparent 0);
+  background-size: 24px 24px;
+}
+
+.ticket-perforation {
+  background-image:
+    radial-gradient(circle at 0 50%, #faf8f5 12px, transparent 12.5px),
+    radial-gradient(circle at 100% 50%, #faf8f5 12px, transparent 12.5px);
+}
